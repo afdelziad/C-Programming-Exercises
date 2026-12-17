@@ -1,26 +1,33 @@
 # C Programming Exercises
 
-A collection of exercises and practical work from my first year studying Computer Engineering at EMSI.
+Exercises from my Computer Engineering studies at EMSI. I started this repo in my first year and I'm still adding to it now in my second year.
 
-I created this repo to practice algorithms, get comfortable with standard C concepts, and track my learning progress over time.
+I use it to practice C, learn basic algorithms and data structures, and keep track of my progress.
 
-## 📚 Topics Covered
+## 📚 What I Practiced
 
-* Fundamentals & Control Flow : Variables, data types, logic ( 'if' , 'switch' ) , and loops ( 'for' , 'while' , 'do-while' ) .
-* Data Structures : Arrays (1D & 2D matrices) , string handling and manipulation .
-* Core Concepts : Functions, pointers and dynamic memory allocation .
-* Algorithms: Searching, sorting and general problem-solving techniques .
+- **Basics:** variables, data types, conditions (`if`, `switch`) and loops (`for`, `while`, `do-while`)
+- **Arrays and strings:** 1D arrays, 2D arrays (matrices), working with strings
+- **Functions and pointers:** writing functions, using pointers, dynamic memory allocation (`malloc`, `free`)
+- **Files:** reading from and writing to files (`fopen`, `fprintf`, `fscanf`, `fclose`)
+- **Linked lists:** structures (`struct`) and singly linked lists (inserting, deleting and displaying nodes)
+- **Simple algorithms:** searching and sorting
 
-## 📁 Repository Structure
+## 📁 What's Inside
 
-Inside , you'll find focused exercises targeting specific concepts as well as larger scripts combining multiple techniques studied throughout the year.
+- Small exercises, each focused on one concept
+- Longer programs that combine several things I learned
 
-## 🛠️ Tools Used
+## 🛠️ Tools
 
-* **Language:** C
-* **Compiler:** GCC
-* **Editor:** Visual Studio Code
+- **Language:** C
+- **Compiler:** GCC
+- **Editor:** Visual Studio Code
 
-## 👨‍💻 Authors 
+## 📝 Note
 
-ZIAD AFDEL
+I'm still learning, so some solutions can probably be improved. Feedback and suggestions are welcome!
+
+## 👨‍💻 Author
+
+Ziad Afdel
